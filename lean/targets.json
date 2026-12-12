@@ -32,8 +32,8 @@
         "locator": "Section Six, Problem Six point One, printed page fourteen of the first preprint version.",
         "path": "README.md",
         "prior_credit": "The paper credits Přemysl Jedlička with the counts through order fourteen for the two-reductive racks and quandles. Tables One and Two record these partial counts, and the discussion preceding the problem reduces the remaining enumeration to the classes outside those two subclasses.",
-        "revision": "aca90ede2793796da07bfeef8deefa23dfd03f05",
-        "sha256": "10bba68c10c14fe68620b654277057276e76e669aba7606d0dfd2101888414f6"
+        "revision": "8ff91103bb5244fe5cdd6c372647c1dd114e7ac1",
+        "sha256": "1be5120e7ec0ad108795d44f2f5f568c109a6de54d666f4a5954bfbb5b561ec8"
       },
       "state": "preparing",
       "target_digest": "acbc99505b1d3f3d2529204e3889118a7b4980ae52f688e47d4119567600d40b"

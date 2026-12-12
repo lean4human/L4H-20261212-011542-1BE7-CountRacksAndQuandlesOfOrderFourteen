@@ -9,5 +9,34 @@
   "harness_revision": "d1b183641e0034958572fd9d11ea0f424bd7d938",
   "repository": "lean4human/L4H-20261212-011542-1BE7-CountRacksAndQuandlesOfOrderFourteen",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "reading": {
+        "en": {
+          "statement": "Determine $r(14)$ and $q(14)$, the numbers of isomorphism classes of all racks and of all quandles, respectively, on sets of exactly fourteen elements. Give both exact integer values and justify the two counts.",
+          "title": "Counting racks and quandles of order fourteen up to isomorphism",
+          "value": "The two totals extend the paper’s enumeration up to isomorphism from order thirteen to order fourteen. The non-two-reductive classes at that order are the missing part of the enumeration."
+        },
+        "zh": {
+          "statement": "求恰有十四个元素的所有 rack 的同构类总数 $r(14)$，以及所有 quandle 的同构类总数 $q(14)$。请给出两个确切整数，并论证各自的计数。",
+          "title": "十四阶 rack 与 quandle 的同构类计数",
+          "value": "两个总数将原论文的同构类计数从十三阶推进到十四阶。计数中待确定的部分是十四阶的非二约化同构类。"
+        }
+      },
+      "source": {
+        "authors": [
+          "Petr Vojtěchovský",
+          "Seung Yeop Yang"
+        ],
+        "locator": "Section Six, Problem Six point One, printed page fourteen of the first preprint version.",
+        "path": "README.md",
+        "prior_credit": "The paper credits Přemysl Jedlička with the counts through order fourteen for the two-reductive racks and quandles. Tables One and Two record these partial counts, and the discussion preceding the problem reduces the remaining enumeration to the classes outside those two subclasses.",
+        "revision": "aca90ede2793796da07bfeef8deefa23dfd03f05",
+        "sha256": "10bba68c10c14fe68620b654277057276e76e669aba7606d0dfd2101888414f6"
+      },
+      "state": "preparing",
+      "target_digest": "acbc99505b1d3f3d2529204e3889118a7b4980ae52f688e47d4119567600d40b"
+    }
+  }
 }
